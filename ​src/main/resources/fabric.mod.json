@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "antijitter",
+  "version": "1.0.0",
+  "name": "AntiJitter CPVP",
+  "description": "Fixes high sensitivity camera tremor on mobile launchers over long sessions.",
+  "authors": ["PARALELXS"],
+  "environment": "client",
+  "entrypoints": {},
+  "mixins": [
+    "antijitter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11"
+  }
+}
